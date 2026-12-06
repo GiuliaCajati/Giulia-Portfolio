@@ -999,9 +999,9 @@ SOFTWARE.
     const start = performance.now();
     function draw(now) {
       const seconds = (now - start) / 1000;
-      const secondLeg = seconds >= 12.4;
+      const secondLeg = seconds >= 10.55;
       const leg = secondLeg ? 1 : 0;
-      const elapsed = secondLeg ? seconds - 12.4 : seconds - 3.25;
+      const elapsed = secondLeg ? seconds - 10.55 : seconds - 2.4;
       const ratio = Math.max(0, Math.min(1, elapsed / (secondLeg ? 6.1 : 5.4)));
       const distance = lengths[leg] * ratio * ratio * (3 - 2 * ratio);
       const p = routes[leg].getPointAtLength(distance);
@@ -1009,8 +1009,8 @@ SOFTWARE.
       const after = routes[leg].getPointAtLength(Math.min(lengths[leg], distance + .8));
       const heading = Math.atan2(after.y - before.y, after.x - before.x) * 180 / Math.PI;
       jet.style.transform = 'translate('+p.x+'px,'+p.y+'px) rotate('+heading+'deg)';
-      stops[seconds < 8.05 ? 0 : seconds < 17.9 ? 1 : 2].checked = true;
-      if (seconds < 19.0) journeyFrame = requestAnimationFrame(draw);
+      stops[seconds < 7.2 ? 0 : seconds < 16.05 ? 1 : 2].checked = true;
+      if (seconds < 17.15) journeyFrame = requestAnimationFrame(draw);
       else park();
     }
     draw(start);
@@ -1057,7 +1057,7 @@ SOFTWARE.
     still(0);
     if (motionOff()) return;
     stage.classList.add('is-playing');
-    const edges=[[4.9,6],[12,13.1],[19.5,20.65]];
+    const edges=[[3.7,4.8],[10.8,11.9],[17,18.15]];
     const started=performance.now();
     function draw(now){
       const t=(now-started)/1000;
@@ -1069,9 +1069,9 @@ SOFTWARE.
         if(opacity>.5)active=i;
       });
       frames.forEach((frame,i)=>frame.setAttribute('aria-hidden',String(i!==active)));
-      vehicles(progress(t,5.95,11.75),progress(t,13.1,16.1),progress(t,20.25,24.7));
-      choices[t<12.3?0:t<19.8?1:2].checked=true;
-      if(t<25.4)journeyFrame=requestAnimationFrame(draw);
+      vehicles(progress(t,4.75,10.55),progress(t,11.9,14.9),progress(t,17.75,22.2));
+      choices[t<11.1?0:t<17.3?1:2].checked=true;
+      if(t<22.9)journeyFrame=requestAnimationFrame(draw);
     }
     draw(started);
   }
