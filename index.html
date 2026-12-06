@@ -289,7 +289,7 @@ html.story-motion-paused .studio-sheet *, .stop[hidden] .studio-sheet *{animatio
 @media(prefers-reduced-motion:reduce){#s-hawaii .hotel-panorama *{animation:none!important;transition:none!important}}
 @media(max-width:490px){.hotel-panorama .hotel-property-labels{padding: .2rem .12rem .5rem;gap:.12rem}.hotel-property-labels .h14-name{font-size:clamp(.67rem,2.92vw,.82rem)}.hotel-property-labels .h14-location{letter-spacing:.08em}}
 </style>
-<style id="mercor-review-style">
+<style id="mercor-screen-style">
 #s-now .mercor-stage{
   box-sizing:border-box;display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);
   gap:clamp(5px,1.3vw,17px);align-items:center;aspect-ratio:auto;min-height:clamp(255px,30vw,325px);
@@ -307,68 +307,34 @@ html.story-motion-paused .studio-sheet *, .stop[hidden] .studio-sheet *{animatio
   position:relative;box-sizing:border-box;overflow:hidden;border:1px solid #4b424c;border-radius:8px;
   background:linear-gradient(135deg,#35494c,#353943 78%);color:#faf5e7
 }
-#s-now .mercor-bar{
-  padding:clamp(7px,1.2vw,12px) clamp(10px,2vw,19px);display:flex;align-items:baseline;justify-content:space-between;gap:.55rem;
-  background:#29383d;border-bottom:1px solid #677473
+#s-now .mercor-display{
+  display:grid;place-items:center;height:clamp(207px,calc(156px + 7.6vw),241px)
 }
-#s-now .mercor-bar strong{font:500 clamp(20px,2.7vw,29px)/1 Georgia,serif;color:#fff4dc}
-#s-now .mercor-bar span{font:550 clamp(11px,1.25vw,13px)/1.25 system-ui,sans-serif;letter-spacing:.025em;color:#c7e2d5}
-#s-now .mercor-request{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:10px clamp(10px,2vw,19px) 3px}
-#s-now .mercor-request code{font:550 clamp(11px,1.55vw,15px)/1.35 ui-monospace,monospace;color:#cee3de;white-space:nowrap}
-#s-now .mercor-request svg{width:clamp(48px,7vw,94px);height:20px;min-height:0;display:block}
-@keyframes mercor-packet-trace{0%,18%{transform:translateX(0);opacity:0}24%{opacity:1}55%{transform:translateX(42px);opacity:1}65%,100%{transform:translateX(45px);opacity:0}}
-#s-now .mercor-packet{animation:mercor-packet-trace 4.5s ease-in-out infinite}
-#s-now .mercor-review-panels{padding:1px clamp(10px,2vw,19px) 12px}
-#s-now .mercor-panel{box-sizing:border-box;min-height:clamp(88px,9vw,100px);padding:6px 0 9px;margin:0}
-#s-now .mercor-panel h4{padding:0;margin:0 0 4px;font:650 clamp(11px,1.25vw,14px)/1.3 system-ui,sans-serif;color:#d7cbb9}
-#s-now .mercor-panel p{margin:0;padding:0;max-width:27ch;font:500 clamp(17px,2.15vw,24px)/1.15 Georgia,serif;color:#fff7e7;letter-spacing:-.012em}
-#s-now .mercor-feedback h4{color:#b9e6cb}
-#s-now .mercor-feedback small{display:block;color:#d7e7de;margin:.25rem 0 0;font:450 clamp(12px,1.35vw,15px)/1.3 system-ui,sans-serif}
-#s-now .mercor-console{display:block;border:0;padding:0 0 38px;margin:0;position:relative}
-#s-now .mercor-review-switch{
-  box-sizing:border-box;position:absolute;bottom:0;left:0;cursor:pointer;white-space:nowrap;list-style:none;
-  display:inline-flex;gap:7px;align-items:center;justify-content:center;
-  min-height:36px;padding:4px 12px;border:1px solid #bfcab6;border-radius:5px;box-shadow:0 2px 0 #1f2f32;
-  font:650 clamp(12px,1.5vw,15px)/1.2 system-ui,sans-serif;color:#26383a;background:#e2e7cf
+#s-now .mercor-wordmark{
+  font:500 clamp(36px,4.7vw,51px)/1 Georgia,serif;letter-spacing:-.035em;color:#fff4dc
 }
-#s-now .mercor-review-switch::marker,#s-now .mercor-review-switch::-webkit-details-marker{display:none;content:""}
-#s-now .mercor-review-switch:focus-visible{outline:3px solid #f5cd8c;outline-offset:2px}
-#s-now .mercor-review-switch:hover{background:#f3efda}
-#s-now .mercor-review-switch .mercor-pen{display:block;width:16px;height:16px;flex:none}
-#s-now .mercor-return-label,#s-now .mercor-console[open] .mercor-reveal-label{display:none}
-#s-now .mercor-console[open] .mercor-return-label{display:inline}
-#s-now .mercor-review-panels:has(.mercor-console[open])>.mercor-answer{display:none}
 #s-now .mercor-chin{height:9px;display:flex;align-items:center;justify-content:flex-end;padding-right:9px}
 #s-now .mercor-chin i{width:4px;height:3px;border-radius:100%;background:#6c8b71}
 #s-now .mercor-foot{display:block;width:46%;min-height:0;height:auto;margin:0 auto}
 @media(max-width:600px){
+  #s-now .mercor-display{height:220px}
   #s-now .mercor-stage{grid-template-columns:minmax(0,.43fr) minmax(0,1fr);gap:3px;padding:9px 9px 9px 0;min-height:0}
   #s-now .mercor-ride{overflow:hidden;position:relative}
   #s-now .mercor-ride .gscene-now{width:163%;max-width:none;transform:translateX(-36.5%)}
   #s-now .mercor-ride .mercor-studio-window{transform:translate(200px,18px) scale(.6)}
   #s-now .mercor-rig{padding:0}
   #s-now .mercor-monitor{border-radius:9px;padding:4px 4px 0}
-  #s-now .mercor-bar{padding:8px 9px}
-  #s-now .mercor-review-panels{padding:0 9px 7px}
-  #s-now .mercor-request{padding:7px 9px 2px}
-  #s-now .mercor-panel{min-height:104px;padding:5px 0 7px}
-  #s-now .mercor-console{padding-bottom:40px}
-  #s-now .mercor-review-switch{min-height:38px;padding:4px 9px;gap:5px}
   #s-now .mercor-chin{height:7px}
 }
 @media(max-width:480px){
+  #s-now .mercor-display{height:188px}
   #s-now .mercor-stage{grid-template-columns:minmax(0,1fr);gap:0;padding:4px clamp(12px,4vw,20px) 9px}
   #s-now .mercor-ride{justify-self:center;width:195px;max-width:80%;height:127px}
   #s-now .mercor-ride .gscene-now{width:100%;height:100%;transform:none}
   #s-now .mercor-ride .mercor-studio-window{transform:none}
   #s-now .mercor-rig{width:min(100%,365px);justify-self:center}
-  #s-now .mercor-bar{padding:7px 11px}
-  #s-now .mercor-request{padding:5px 11px 0}
-  #s-now .mercor-review-panels{padding:0 11px 7px}
-  #s-now .mercor-panel{min-height:78px}
   #s-now .mercor-foot{width:37%}
 }
-@media(prefers-reduced-motion:reduce){#s-now .mercor-packet{animation:none}}
 </style>
 
 <style id="desk16-layout">
@@ -804,43 +770,10 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
 <g mask="url(#ride16-hardware)"><g clip-path="url(#ride16-frame)"><use href="#ride16-raster"/></g></g><g clip-path="url(#ride16-floor-rail)"><use href="#ride16-raster"/></g><ellipse cx="177" cy="530" rx="19.9" ry="22" fill="#5e5147" stroke="#51463c" stroke-width="1.7"/><ellipse cx="177" cy="530" rx="9" ry="10" fill="#847566"/><g style="transform-origin:0 0;animation:ride16-frontcrank 1.44s linear infinite"><path d="M177 530L175 480" fill="none" stroke="#544640" stroke-width="8" stroke-linecap="round"/><path d="M177 529L175 481" fill="none" stroke="#867369" stroke-width="3" stroke-linecap="round"/></g><g style="transform-origin:0 0;animation:ride16-frontcalf 1.44s linear infinite"><g clip-path="url(#ride16-calf)"><use href="#ride16-raster"/></g></g><g style="transform-origin:0 0;animation:ride16-frontthigh 1.44s linear infinite"><g clip-path="url(#ride16-thigh)"><use href="#ride16-raster"/></g></g><g style="transform-origin:0 0;animation:ride16-frontshoe 1.44s linear infinite"><g clip-path="url(#ride16-shoe)"><use href="#ride16-raster"/></g></g><g clip-path="url(#ride16-top)"><use href="#ride16-raster"/></g></g></g>
 </svg></div>
 <div class="mercor-rig">
-  <section class="mercor-monitor" aria-label="Interactive example of a Mercor AI review">
-    <div class="mercor-display">
-      <header class="mercor-bar">
-        <strong>Mercor</strong><span>AI review</span>
-      </header>
-      <div class="mercor-request">
-        <code>POST /orders</code>
-        <svg aria-hidden="true" viewBox="0 0 94 20" fill="none">
-          <path d="M8 11h45l3-5 4 10 4-8 3 3h5" stroke="#90c5b3" stroke-width="1.6" stroke-linecap="round"/>
-          <path d="M72 11h12" stroke="#dfa98d" stroke-width="1.6" stroke-dasharray="1 3" stroke-linecap="round"/>
-          <circle cx="6" cy="11" r="3" fill="#a1cbb8"/><circle class="mercor-packet" cx="8" cy="11" r="2.3" fill="#fff0b8"/>
-          <circle cx="88" cy="11" r="4" stroke="#e4b7a6" stroke-width="1.3"/><path d="M88 8.8v2.5l1.5.7" stroke="#e4b7a6" stroke-width="1.1" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <div class="mercor-review-panels">
-        <div class="mercor-answer mercor-panel">
-          <h4>Model answer</h4>
-          <p>“A timeout means the order failed.”</p>
-        </div>
-        <details class="mercor-console">
-          <summary class="mercor-review-switch">
-            <svg class="mercor-pen" aria-hidden="true" viewBox="0 0 20 20" fill="none">
-              <path d="m4 13-1 4 4-1L17 6l-3-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-              <path d="m12 5 3 3M4 13l3 3" stroke="currentColor" stroke-width="1.4"/>
-            </svg>
-            <span class="mercor-reveal-label">Show my review</span><span class="mercor-return-label">Back to the answer</span>
-          </summary>
-          <div class="mercor-feedback mercor-panel">
-            <h4>My review</h4>
-            <p>The order may already exist.</p>
-            <small>Check its status before retrying so you don’t place it twice.</small>
-          </div>
-        </details>
-      </div>
-    </div>
+  <div class="mercor-monitor">
+    <div class="mercor-display"><span class="mercor-wordmark">Mercor</span></div>
     <div class="mercor-chin" aria-hidden="true"><i></i></div>
-  </section>
+  </div>
   <svg class="mercor-foot" viewBox="0 0 190 22" aria-hidden="true">
     <ellipse cx="95" cy="19" rx="89" ry="3" fill="#b3a8a5" opacity=".36"/>
     <path d="M78 0h34l3 12 18 3q3 1 3 3H54q0-2 3-3l18-3Z" fill="#a8b7aa" stroke="#534957" stroke-width="1.5" stroke-linejoin="round"/>
