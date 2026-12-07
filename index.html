@@ -384,19 +384,22 @@ html.story-motion-paused .studio-sheet *, .stop[hidden] .studio-sheet *{animatio
 </style>
 <style id="finale-style">
 .finale-meta{margin-bottom:.8rem}
-.finale-scenes-nav{display:flex;flex-wrap:wrap;gap:.25rem}
-.finale-scenes-nav a{display:inline-flex;align-items:center;gap:.3rem;padding:.38rem .63rem;border-radius:999px;color:var(--soft);font-size:.83rem;font-weight:650;line-height:1.25;text-decoration:none}
-.finale-scenes-nav a:hover{color:var(--berry);text-decoration:underline}
-.finale-scenes-nav a[aria-current],html:not(.routed) #final-chapter:has(#s-bio:target) .finale-scenes-nav a[href="#s-bio"],html:not(.routed) #final-chapter:has(#s-now:target) .finale-scenes-nav a[href="#s-now"]{background:#f1e0e7;color:var(--berry)}
-.finale-scenes-nav svg{width:1.1em;height:1.1em;flex:none}
+.finale-meta .position{border-right:0;padding-right:0}
 .finale-scenes{display:grid}
 .finale-scene{grid-area:1/1;min-width:0;align-self:start}
 .finale-scene[hidden]{display:none}
 .finale-scene>.stop-title{margin-bottom:1rem}
+.stop .finale-scene>.stage{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.finale-scenes-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-inline:3%;background:#f9f5e9;border:1px solid #cbbdc4;border-top:0;border-radius:0 0 12px 12px;overflow:hidden}
+.finale-scenes-nav a{display:flex;align-items:center;justify-content:center;gap:.3rem;padding:.73rem .1rem .59rem;border-bottom:3px solid transparent;text-align:center;text-decoration:none;color:#65706a;font-size:clamp(.72rem,1.6vw,.87rem);font-weight:560;line-height:1.25}
+.finale-scenes-nav a:hover{color:#244b47;background:#f1ecdf}
+.finale-scenes-nav a[aria-current]{color:#284c47;border-bottom-color:#497069;font-weight:700}
+.finale-scenes-nav a:focus-visible{outline:2px solid #925443;outline-offset:-3px}
+.finale-scenes-nav svg{width:1.1em;height:1.1em;flex:none}
 html:not(.routed) #final-chapter:has(.finale-scene:target),html:not(.routed) #s-now:target{display:block}
 html:not(.routed) #final-chapter:has(#s-now:target) #s-bio{display:none}
 @media(max-width:420px){
-  .finale-scenes-nav a{padding:.32rem .4rem;font-size:.75rem}
+  .finale-scenes-nav{grid-template-columns:3fr 2fr}
 }
 </style>
 <style id="folio18-landing">
@@ -1066,10 +1069,6 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
     </g><text class="coach14-names" fill="#4b3a43" x="673" y="260" text-anchor="start">MiFido</text></a></svg></div><div class="scene-body"><p class="caption">I kept noticing how differently two people could react to the same thing. I built <a href="https://apps.apple.com/us/app/mygrowth-wellness/id6471742430" target="_blank" rel="noreferrer">MyGrowth</a> for personal check-ins and small daily habits, and <a href="https://apps.apple.com/us/app/mifido-trust-your-anchor/id6756627879" target="_blank" rel="noreferrer">MiFido</a> for exploring patterns in the body and in relationships.</p><details class="more"><summary><span><svg class="keyicon" viewBox="0 0 36 25" aria-hidden="true"><g transform="rotate(-18 17 13)" stroke="#593549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#e6be75" d="M12 10h20v4h-4v4h-4v-4H12z"/><ellipse cx="8" cy="12" rx="6.7" ry="8" fill="#edb8c7"/><circle cx="8" cy="12" r="2.3" fill="#fffbf4"/></g></svg>Explore more</span></summary><div class="detailtext"><p>I like figuring out how systems work. In hotels, I’d follow a guest’s request across shifts. In software, I could trace a score back to the code. That same curiosity drew me to how people make sense of what they feel.</p><p>I trained with Alyssa Nobriga, explored somatic breathwork, and started Anchor Collective to share those practices. I added habit tracking to MyGrowth so I could come back to a practice. Breathwork was the one that made me want to open a biology book.</p></div></details><nav class="stop-nav" aria-label="Chapter navigation"><a class="back" href="#s-engineering">Previous stop</a><a class="pill" href="#s-bio">Next stop</a></nav></div></article><article class="stop" id="final-chapter" aria-label="Biology and Arlington, today">
   <div class="scene-meta finale-meta">
     <span class="position" aria-label="Chapter 5 of 5">5 / 5</span>
-    <nav class="finale-scenes-nav" aria-label="Scenes in chapter 5">
-      <a href="#s-bio">Cells and the Nervous system</a>
-      <a href="#s-now"><svg class="lucide lucide-bike" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>Today</a>
-    </nav>
   </div>
   <div class="finale-scenes">
     <section class="finale-scene" id="s-bio" aria-labelledby="t-bio">
@@ -1162,7 +1161,12 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
 <g fill="#a8b9a6" stroke="#82958d" stroke-width=".65"><path d="M646 166l-.4-5 4-1 .5 6zm8-1-.7-10 4-.5.8 10zm8-1-1-13 4-.5 1 13z"/></g>
 </g>
 </g>
-</g><g fill="#695763" font-family="Georgia,serif" text-anchor="middle" font-size="13.5"><g class="bl15-wide"><text x="98" y="249">Breath &amp; brain</text><text x="213" y="249">Inside a cell</text><text x="388" y="249">CellLab</text><text x="617" y="249">Gene Atlas</text></g><g class="bl15-small" font-size="14"><text x="106" y="139">Breath &amp; brain</text><text x="318" y="139">Inside a cell</text><text x="106" y="278">CellLab</text><text x="319" y="278">Gene Atlas</text></g></g></svg></div><div class="scene-body"><p class="caption">Breathwork made me curious about how my brain and body communicate. Biology class gave me a place to start; when we learned how a cell reads DNA, I built CellLab so I could watch it happen.</p><details class="more"><summary><span><svg class="keyicon" viewBox="0 0 36 25" aria-hidden="true"><g transform="rotate(-18 17 13)" stroke="#593549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#e6be75" d="M12 10h20v4h-4v4h-4v-4H12z"/><ellipse cx="8" cy="12" rx="6.7" ry="8" fill="#edb8c7"/><circle cx="8" cy="12" r="2.3" fill="#fffbf4"/></g></svg>Explore more</span></summary><div class="detailtext"><p>Transcription was the moment it clicked: I wanted to see the RNA strand take shape, so in CellLab you build it one letter at a time. Gene Atlas came from another question I kept asking in class: where in the body is this gene actually active?</p><p>I’m especially curious about the overlap between neuroscience and epigenetics—how stress and experience shape the brain and body, down to which genes are active where. When a neuroscience paper mentions a gene, Gene Atlas gives me somewhere to start. I can look up which tissues express it and read what researchers have found.</p><div class="linkrow"><a href="https://apps.apple.com/us/app/celllab/id6834817626" target="_blank" rel="noreferrer">CellLab</a><a href="https://giuliacajati.github.io/gene-atlas/" target="_blank" rel="noreferrer">Gene Atlas</a></div></div></details></div>
+</g><g fill="#695763" font-family="Georgia,serif" text-anchor="middle" font-size="13.5"><g class="bl15-wide"><text x="98" y="249">Breath &amp; brain</text><text x="213" y="249">Inside a cell</text><text x="388" y="249">CellLab</text><text x="617" y="249">Gene Atlas</text></g><g class="bl15-small" font-size="14"><text x="106" y="139">Breath &amp; brain</text><text x="318" y="139">Inside a cell</text><text x="106" y="278">CellLab</text><text x="319" y="278">Gene Atlas</text></g></g></svg></div>
+    <nav class="finale-scenes-nav" aria-label="Scenes in chapter 5">
+      <a href="#s-bio" aria-current="true">Cells and the Nervous system</a>
+      <a href="#s-now"><svg class="lucide lucide-bike" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>Today</a>
+    </nav>
+    <div class="scene-body"><p class="caption">Breathwork made me curious about how my brain and body communicate. Biology class gave me a place to start; when we learned how a cell reads DNA, I built CellLab so I could watch it happen.</p><details class="more"><summary><span><svg class="keyicon" viewBox="0 0 36 25" aria-hidden="true"><g transform="rotate(-18 17 13)" stroke="#593549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#e6be75" d="M12 10h20v4h-4v4h-4v-4H12z"/><ellipse cx="8" cy="12" rx="6.7" ry="8" fill="#edb8c7"/><circle cx="8" cy="12" r="2.3" fill="#fffbf4"/></g></svg>Explore more</span></summary><div class="detailtext"><p>Transcription was the moment it clicked: I wanted to see the RNA strand take shape, so in CellLab you build it one letter at a time. Gene Atlas came from another question I kept asking in class: where in the body is this gene actually active?</p><p>I’m especially curious about the overlap between neuroscience and epigenetics—how stress and experience shape the brain and body, down to which genes are active where. When a neuroscience paper mentions a gene, Gene Atlas gives me somewhere to start. I can look up which tissues express it and read what researchers have found.</p><div class="linkrow"><a href="https://apps.apple.com/us/app/celllab/id6834817626" target="_blank" rel="noreferrer">CellLab</a><a href="https://giuliacajati.github.io/gene-atlas/" target="_blank" rel="noreferrer">Gene Atlas</a></div></div></details></div>
     </section>
     <section class="finale-scene" id="s-now" aria-labelledby="t-now" hidden>
       <h3 class="stop-title" id="t-now" tabindex="-1">Arlington, today</h3><div class="stage studio-sheet mercor-stage"><div class="mercor-ride"><svg xmlns="http://www.w3.org/2000/svg" class="gscene gscene-now" viewBox="0 0 420 267" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Giulia teaches a cycling class in Arlington, with a view across the Potomac.">
@@ -1214,7 +1218,12 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
     <path d="M77 5h36m-54 11h73" stroke="#839787" stroke-width="1" fill="none"/>
   </svg>
 </div>
-</div><div class="scene-body"><p class="caption">I’m back in Arlington. At Mercor, I read AI answers the way I’d review a teammate’s code. You can still find me teaching cycle, too.</p><details class="more"><summary><span><svg class="keyicon" viewBox="0 0 36 25" aria-hidden="true"><g transform="rotate(-18 17 13)" stroke="#593549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#e6be75" d="M12 10h20v4h-4v4h-4v-4H12z"/><ellipse cx="8" cy="12" rx="6.7" ry="8" fill="#edb8c7"/><circle cx="8" cy="12" r="2.3" fill="#fffbf4"/></g></svg>Explore more</span></summary><div class="detailtext"><p>As a Software Engineer Expert at Mercor, I check the reasoning behind a model’s answer and explain what I’d change. The team uses that feedback in model training. Around DC, I’m involved with Pitch Labs and DMV Petri Dish.</p><p>I’d love to bring my full-stack experience to a neuroscience or psychology lab. My favorite part is sitting down with the person doing the research and figuring out what would make their work easier.</p></div></details></div>
+</div>
+    <nav class="finale-scenes-nav" aria-label="Scenes in chapter 5">
+      <a href="#s-bio">Cells and the Nervous system</a>
+      <a href="#s-now" aria-current="true"><svg class="lucide lucide-bike" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>Today</a>
+    </nav>
+    <div class="scene-body"><p class="caption">I’m back in Arlington. At Mercor, I read AI answers the way I’d review a teammate’s code. You can still find me teaching cycle, too.</p><details class="more"><summary><span><svg class="keyicon" viewBox="0 0 36 25" aria-hidden="true"><g transform="rotate(-18 17 13)" stroke="#593549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#e6be75" d="M12 10h20v4h-4v4h-4v-4H12z"/><ellipse cx="8" cy="12" rx="6.7" ry="8" fill="#edb8c7"/><circle cx="8" cy="12" r="2.3" fill="#fffbf4"/></g></svg>Explore more</span></summary><div class="detailtext"><p>As a Software Engineer Expert at Mercor, I check the reasoning behind a model’s answer and explain what I’d change. The team uses that feedback in model training. Around DC, I’m involved with Pitch Labs and DMV Petri Dish.</p><p>I’d love to bring my full-stack experience to a neuroscience or psychology lab. My favorite part is sitting down with the person doing the research and figuring out what would make their work easier.</p></div></details></div>
     </section>
   </div>
   <nav class="stop-nav" aria-label="Chapter navigation">
@@ -1230,8 +1239,6 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
    const splash = document.querySelector('.intro-splash');
    const finale = document.getElementById('final-chapter');
    const finaleScenes = {'s-bio':document.getElementById('s-bio'),'s-now':document.getElementById('s-now')};
-   const finaleNav = finale.querySelector('.finale-scenes-nav');
-   const finaleLinks = finaleNav.querySelectorAll('a');
    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
    let finaleScene = 's-bio';
    let finaleTimer;
@@ -1254,10 +1261,6 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
      const incoming = finaleScenes[id];
      finaleScene = id;
      settleFinale();
-     finaleLinks.forEach(link => {
-       if (link.hash === '#'+id) link.setAttribute('aria-current','true');
-       else link.removeAttribute('aria-current');
-     });
      if (!animate || outgoing === incoming || !finaleMotionEnabled()) return;
 
      outgoing.hidden = false;
@@ -1310,17 +1313,15 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
      }
      if (id === 's-bio' && !stayingInFinale && finaleMotionEnabled()) {
        finaleTimer = setTimeout(() => {
-         if (!document.hidden && window.scrollY < 24) showFinaleScene('s-now', true);
-       }, 11000);
+         const reading = finaleScenes['s-bio'].querySelector('.more[open],.scene-body:focus-within,.finale-scenes-nav:focus-within');
+         if (!reading) showFinaleScene('s-now', true);
+       }, 5000);
      }
      lastRoute = id;
    }
 
-   for (const event of ['pointerdown','wheel','keydown','focusin']) {
-     finale.closest('.tour-inner').addEventListener(event,cancelFinaleAdvance,{passive:true});
-   }
-   finaleNav.addEventListener('click',event => {
-     const link = event.target.closest('a');
+   finale.addEventListener('click',event => {
+     const link = event.target.closest('.finale-scenes-nav a');
      if (!link || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
      if (link.hash !== location.hash) return;
      event.preventDefault();
@@ -1329,6 +1330,7 @@ html.story-motion-paused .gscene-coaching *, .gscene-coaching.story-motion-pause
      if (id === finaleScene) return;
      showFinaleScene(id, true);
      finaleScenes[id].querySelector('h3').focus({preventScroll:true});
+     alignViewport(id);
    });
    function pauseFinale() {
      cancelFinaleAdvance();
